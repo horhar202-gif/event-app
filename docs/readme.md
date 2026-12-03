@@ -21,3 +21,5 @@ Open `src/index.html` in a browser.
 Stage each file in Source Control, enter a commit message, and push the branch to GitHub. Open pull requests to integrate changes into `main`.
 
 Alternative path: revert to restore previous state.
+
+Fetch updates the remote branch references before Pull integrates incoming commits.
