@@ -1,0 +1,11 @@
+a4cbe6b Resolve merge conflict
+bb56268 Update event heading for documentation
+2e4aac3 Revert added paragraph
+13975f7 Add demo paragraph
+7e23e00 Add blue CSS style to heading
+73cc1b7 Asynchronous fetch for remote changes
+9f61ac2 Add setup documentation
+9899bd7 Add initial documentation
+f7c0360 Change heading text
+1fd0e94 Add blue CSS style to heading
+9ac7210 Add initial HTML file
